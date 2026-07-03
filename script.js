@@ -1,10 +1,7 @@
 document.documentElement.classList.add("js-enabled");
 
-const revealTargets = document.querySelectorAll(
-  ".hero-section, .about-section, .skills-section, .experience-section, .projects-section, .contact-section, .site-footer"
-);
-
-revealTargets.forEach((target) => target.classList.add("premium-reveal"));
+/* Scroll reveal for content blocks */
+const revealTargets = document.querySelectorAll(".reveal-block");
 
 if (!("IntersectionObserver" in window)) {
   revealTargets.forEach((target) => target.classList.add("is-visible"));
@@ -18,14 +15,13 @@ if (!("IntersectionObserver" in window)) {
         }
       });
     },
-    {
-      threshold: 0.24,
-    }
+    { threshold: 0.18 }
   );
 
   revealTargets.forEach((target) => revealOnScroll.observe(target));
 }
 
+/* Contact form via EmailJS */
 const contactForm = document.getElementById("contact-form");
 
 function initContactForm() {
@@ -60,6 +56,7 @@ function initContactForm() {
 
 initContactForm();
 
+/* Mobile navigation toggle */
 const siteHeader = document.querySelector(".site-header");
 const navToggle = document.querySelector(".nav-toggle");
 const navLinks = document.querySelectorAll(".main-nav a");
