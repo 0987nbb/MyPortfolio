@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Muhammad Ali Raza - .NET Developer portfolio built with ASP.NET MVC, Angular, and modern web technologies.">
+  <title>Muhammad Ali Raza | .NET Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Muhammad Ali Raza home">
+        <span class="brand-mark">MAR</span>
+        <span class="brand-text">Muhammad Ali Raza</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section id="home" class="vip-hero-section" aria-labelledby="vip-hero-title">
+      <div class="vip-hero-glow vip-hero-glow-one"></div>
+      <div class="vip-hero-glow vip-hero-glow-two"></div>
+
+      <div class="vip-hero-card">
+        <div class="vip-profile-frame">
+          <img src="assets/profile.jpg" alt="Muhammad Ali Raza profile photo" width="190" height="190" loading="eager" decoding="async" onerror="this.hidden=true">
+        </div>
+        <p class="vip-hero-kicker">.NET Developer Portfolio</p>
+        <h1 id="vip-hero-title" class="vip-hero-name">Muhammad Ali Raza</h1>
+        <p class="vip-hero-role">.NET Developer | ASP.NET MVC | Angular</p>
+        <p class="vip-hero-tagline">
+          Building scalable web applications with clean architecture, RESTful APIs, Angular, and AI-assisted development workflows.
+        </p>
+        <div class="vip-hero-meta d-flex flex-row justify-content-center align-items-center gap-3" aria-label="Contact summary">
+          <a href="https://www.google.com/maps/search/Islamabad,+Pakistan" target="_blank" rel="noopener noreferrer">
+            <span class="hero-meta-icon" aria-hidden="true">📍</span>
+            <span class="hero-meta-text">Islamabad, Pakistan</span>
+          </a>
+          <a href="tel:03017313391">
+            <span class="hero-meta-icon" aria-hidden="true">📞</span>
+            <span class="hero-meta-text">03017313391</span>
+          </a>
+          <a href="mailto:aalirazamughal71@gmail.com">
+            <span class="hero-meta-icon" aria-hidden="true">✉️</span>
+            <span class="hero-meta-text">aalirazamughal71@gmail.com</span>
+          </a>
+        </div>
+
+        <div class="hero-proof-grid" aria-label="Portfolio proof points">
+          <span><strong>BSCS</strong> Graduate</span>
+          <span><strong>Full stack</strong> .NET + Angular</span>
+          <span><strong>AI</strong> Assisted workflow</span>
+        </div>
+
+        <div class="vip-hero-buttons" aria-label="Hero actions">
+          <a class="vip-hero-btn vip-hero-btn-primary" href="#projects">View Projects</a>
+          <a class="vip-hero-btn vip-hero-btn-ghost" href="#contact">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <main class="hero-section">
+      <section class="hero-content" aria-labelledby="hero-title">
+        <p class="eyebrow">.NET Developer</p>
+        <h1 id="hero-title">Scalable web apps with clean backend logic and modern frontend polish.</h1>
+        <p class="hero-copy">
+          Results-oriented developer experienced in C#, ASP.NET Core MVC, RESTful APIs, Angular,
+          SQL Server, Bootstrap, and modern AI-assisted development tools.
+        </p>
+
+        <div class="hero-actions" aria-label="Portfolio actions">
+          <a class="btn btn-primary" href="#projects">View Work</a>
+          <a class="btn btn-secondary" href="#contact">Contact Me</a>
+        </div>
+      </section>
+
+      <aside class="hero-panel" aria-label="Professional highlights">
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          Available for premium projects
+        </div>
+
+        <div class="metric-grid">
+          <div class="metric-card">
+            <span class="metric-value">.NET</span>
+            <span class="metric-label">Backend Development</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">MVC</span>
+            <span class="metric-label">ASP.NET Core Apps</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">API</span>
+            <span class="metric-label">REST + Swagger</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">AI</span>
+            <span class="metric-label">Codex + Cursor + Claude</span>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <section id="about" class="about-section about-reveal" aria-labelledby="about-title">
+      <div class="about-content">
+        <p class="eyebrow">About Me</p>
+        <h2 id="about-title">Focused on .NET development, clean architecture, and practical problem solving.</h2>
+        <p class="about-copy">
+          I am Muhammad Ali Raza, a results-oriented .NET Developer with experience building
+          scalable web applications using C#, ASP.NET Core MVC, RESTful APIs, Angular, HTML, CSS, and
+          Bootstrap. I enjoy creating maintainable systems with clean architecture, strong database
+          integration, and polished user interfaces.
+        </p>
+
+        <div class="about-info-grid" aria-label="Professional background">
+          <article class="about-glass-card">
+            <span class="about-card-label">Education</span>
+            <h3>Graduated in BSCS - Federal Urdu University</h3>
+            <p>
+              FUUAST, 2022 - 2026. 
+            </p>
+          </article>
+
+          <article class="about-glass-card">
+            <span class="about-card-label">Education</span>
+            <h3>ICS - Punjab Group of Colleges</h3>
+            <p>
+              Completed Intermediate (ICS) from Punjab Group of Colleges.
+            </p>
+          </article>
+
+          <article class="about-glass-card">
+            <span class="about-card-label">Career Focus</span>
+            <h3>.NET Developer</h3>
+            <p>
+              Focused on ASP.NET Core MVC, REST API development, SQL Server integration, Angular
+              interfaces, and clean, scalable application structure.
+            </p>
+          </article>
+
+          <article class="about-glass-card">
+            <span class="about-card-label">Workflow</span>
+            <h3>AI-assisted development</h3>
+            <p>
+              Uses Claude AI, Cursor AI, and OpenAI Codex to accelerate debugging, architecture decisions,
+              implementation, and productivity while keeping code quality high.
+            </p>
+          </article>
+        </div>
+      </div>
+
+      <aside class="about-visual-card" aria-label="About profile highlights">
+        <div class="about-orbit">
+          <span>.NET</span>
+        </div>
+        <div class="about-profile-mark">AR</div>
+        <p class="about-visual-kicker">Software Engineer</p>
+        <h3>Clean architecture, REST APIs, Angular UI, and database-driven systems.</h3>
+        <div class="about-skill-list" aria-label="Core strengths">
+          <span>C#</span>
+          <span>ASP.NET MVC</span>
+          <span>Angular</span>
+          <span>SQL Server</span>
+          <span>OpenAI Codex</span>
+        </div>
+      </aside>
+    </section>
+
+    <section id="skills" class="skills-section" aria-labelledby="skills-title">
+      <div class="skills-heading">
+        <p class="eyebrow">Technical Skills</p>
+        <h2 id="skills-title">A focused technology stack for modern .NET development.</h2>
+      </div>
+
+      <div class="skills-grid" aria-label="Developer skills">
+        <article class="skill-card skill-category-card d-flex flex-column h-100" style="--skill-level: 94%;">
+          <div class="skill-card-top">
+            <span class="skill-icon">BE</span>
+            <span class="skill-level">Backend</span>
+          </div>
+          <h3>Backend</h3>
+          <div class="skill-tags">
+            <span>C#</span>
+            <span>ASP.NET Core MVC</span>
+            <span>.NET Core</span>
+            <span>SQL</span>
+            <span>REST APIs</span>
+            <span>Swagger / OpenAPI</span>
+          </div>
+          <div class="skill-progress" aria-hidden="true">
+            <span></span>
+          </div>
+        </article>
+
+        <article class="skill-card skill-category-card d-flex flex-column h-100" style="--skill-level: 90%;">
+          <div class="skill-card-top">
+            <span class="skill-icon">FE</span>
+            <span class="skill-level">Frontend</span>
+          </div>
+          <h3>Frontend</h3>
+          <div class="skill-tags">
+            <span>Angular</span>
+            <span>JavaScript</span>
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>Bootstrap 5</span>
+          </div>
+          <div class="skill-progress" aria-hidden="true">
+            <span></span>
+          </div>
+        </article>
+
+        <article class="skill-card skill-category-card d-flex flex-column h-100" style="--skill-level: 88%;">
+          <div class="skill-card-top">
+            <span class="skill-icon">TL</span>
+            <span class="skill-level">Tools</span>
+          </div>
+          <h3>Development Tools</h3>
+          <div class="skill-tags">
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>Visual Studio</span>
+            <span>VS Code</span>
+          </div>
+          <div class="skill-progress" aria-hidden="true">
+            <span></span>
+          </div>
+        </article>
+
+        <article class="skill-card skill-category-card d-flex flex-column h-100" style="--skill-level: 86%;">
+          <div class="skill-card-top">
+            <span class="skill-icon">AI</span>
+            <span class="skill-level">AI Tools</span>
+          </div>
+          <h3>AI-assisted Coding</h3>
+          <div class="skill-tags">
+            <span>Claude AI</span>
+            <span>Cursor AI</span>
+            <span>OpenAI Codex</span>
+          </div>
+          <div class="skill-progress" aria-hidden="true">
+            <span></span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="experience-section" aria-labelledby="experience-title">
+      <div class="experience-heading">
+        <p class="eyebrow">Experience</p>
+        <h2 id="experience-title">Hands-on development across backend logic, databases, and polished interfaces.</h2>
+      </div>
+
+      <div class="experience-timeline">
+        <article class="experience-card">
+          <span class="experience-marker" aria-hidden="true"></span>
+          <div class="experience-card-header">
+            <div>
+              <span class="experience-company">Academic and Portfolio Projects</span>
+              <h3>.NET Web Application Developer</h3>
+            </div>
+            <span class="experience-duration">2022 - 2026</span>
+          </div>
+          <ul class="experience-list">
+            <li>Built ASP.NET MVC features with C#, Razor views, layered backend logic, and SQL Server data models.</li>
+            <li>Created responsive interfaces using HTML, CSS, Bootstrap, JavaScript, and Angular fundamentals.</li>
+            <li>Debugged application flows, refined database integration, and documented APIs with Swagger/OpenAPI.</li>
+            <li>Used AI-assisted tools to speed up implementation while reviewing architecture, correctness, and maintainability.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="projects-section" aria-labelledby="projects-title">
+      <div class="projects-heading">
+        <p class="eyebrow">Featured Projects</p>
+        <h2 id="projects-title">Practical systems shaped around clean data flow, reliable features, and usable UI.</h2>
+      </div>
+
+      <div class="projects-grid" aria-label="Portfolio projects">
+        <article class="project-card project-card-featured">
+          <div class="project-card-top">
+            <span class="project-index">01</span>
+            <span class="project-status">Final Year Project</span>
+          </div>
+          <h3>Web Based The Wood Shop System</h3>
+          <p>
+            A web-based management system built using ASP.NET MVC, C#, and SQL Server. I worked on
+            backend logic, database integration, responsive frontend UI, debugging, and feature
+            implementation.
+          </p>
+          <ul class="project-highlights">
+            <li>Designed management workflows for products, orders, customers, and business records.</li>
+            <li>Connected MVC controllers, views, and SQL Server tables into maintainable feature modules.</li>
+            <li>Improved responsive screens so daily operations stay readable on desktop and mobile.</li>
+          </ul>
+          <div class="project-stack" aria-label="The Wood Shop System tech stack">
+            <span>ASP.NET MVC</span>
+            <span>C#</span>
+            <span>SQL Server</span>
+            <span>Responsive UI</span>
+            <span>Debugging</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card-top">
+            <span class="project-index">02</span>
+            <span class="project-status">Portfolio</span>
+          </div>
+          <h3>Developer Portfolio Website</h3>
+          <p>
+            A responsive personal portfolio built to present skills, education, project work, and direct
+            contact options with a polished dark interface.
+          </p>
+          <div class="project-stack" aria-label="Portfolio website tech stack">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>Responsive Design</span>
+          </div>
+          <a class="project-btn" href="#home">View Site</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card-top">
+            <span class="project-index">03</span>
+            <span class="project-status">API Practice</span>
+          </div>
+          <h3>REST API Development Practice</h3>
+          <p>
+            Practice modules focused on CRUD endpoints, validation, database access, API documentation,
+            and clean backend structure for .NET applications.
+          </p>
+          <div class="project-stack" aria-label="REST API practice tech stack">
+            <span>ASP.NET Core</span>
+            <span>REST APIs</span>
+            <span>Swagger</span>
+            <span>SQL</span>
+          </div>
+          <a class="project-btn" href="#contact">Discuss Work</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section" aria-labelledby="contact-title">
+      <div class="contact-shell">
+        <div class="contact-info">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Let us build something polished, practical, and production-ready.</h2>
+          <p class="contact-copy">
+            Have a project, internship opportunity, or .NET development role in mind? Send a message and
+            I will get back to you with a clear, professional response.
+          </p>
+          <div class="contact-note">
+            <strong>Best fit:</strong> ASP.NET MVC projects, REST API work, Angular interfaces, SQL Server integration,
+            and junior .NET developer opportunities.
+          </div>
+
+          <div class="contact-links" aria-label="Contact links">
+            <a href="mailto:aalirazamughal71@gmail.com">
+              <span>Email</span>
+              aalirazamughal71@gmail.com
+            </a>
+            <a href="tel:03017313391">
+              <span>Phone</span>
+              03017313391
+            </a>
+            <a href="https://www.google.com/maps/search/Islamabad,+Pakistan" target="_blank" rel="noopener noreferrer">
+              <span>Location</span>
+              Islamabad, Pakistan
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form" action="#" method="post">
+          <div class="form-field">
+            <input id="name" name="name" type="text" placeholder=" " required>
+            <label for="name">Name</label>
+          </div>
+
+          <div class="form-field">
+            <input id="email" name="email" type="email" placeholder=" " required>
+            <label for="email">Email</label>
+          </div>
+
+          <div class="form-field form-field-message">
+            <textarea id="message" name="message" placeholder=" " rows="6" required></textarea>
+            <label for="message">Message</label>
+          </div>
+
+          <button class="contact-submit py-2 px-4" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Muhammad Ali Raza. All rights reserved.</p>
+      <div class="footer-socials" aria-label="Footer social links">
+        <a href="mailto:aalirazamughal71@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
